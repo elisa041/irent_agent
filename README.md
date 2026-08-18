@@ -1,7 +1,7 @@
-# 🚲 共享租車營運分析 Dashboard 與 AI Agent 優化系統
+# 🚲 共享租車營運分析 Dashboard 與預測租借需求
 
 模擬 **iRent 共享租車** 營運情境，使用歷史租借資料建立分析 Dashboard，
-並整合三個 AI Agent，提供需求預測、車輛調度與行銷建議。
+並預測租借需求、車輛調度與行銷建議。
 
 ---
 
@@ -54,7 +54,7 @@
 
 ---
 
-## 四、三個預測功能
+## 四、預測功能
 
 ### 1️⃣ 需求預測 
 - 使用 `RandomForestRegressor` 模型，依據 `season, yr, mnth, hr, holiday, weekday, workingday, weathersit, temp, atemp, hum, windspeed` 預測 `cnt`
@@ -87,27 +87,7 @@
 1. **專案介紹**：說明專案目標、預測功能與資料欄位
 2. **資料總覽 & 營運 Dashboard**：資料摘要、缺失值檢查、各項視覺化圖表
 3. **AI Agent 預測與建議**：模型評估結果、互動輸入預測介面、車輛調度與行銷建議
-4. **專案結論**：成果總結、觀察發現、未來優化方向、作品集介紹建議
-
----
-
-## 六、如何執行專案
-
-### 1. 安裝套件
-```bash
-pip install -r requirements.txt
-```
-
-### 2. 啟動系統
-```bash
-streamlit run app.py
-```
-
-### 3. 上傳資料
-開啟瀏覽器後，於左側「📁 資料上傳」區塊上傳符合上述欄位格式的 CSV 檔案
-（例如常見的 UCI Bike Sharing Dataset `hour.csv`），即可開始使用 Dashboard 與 AI Agent 功能。
-
-> ⚠️ 若尚未上傳 CSV 檔案，系統會顯示提醒訊息，引導使用者上傳資料。
+4. **專案結論**：成果總結、觀察發現、未來優化方向
 
 ---
 
